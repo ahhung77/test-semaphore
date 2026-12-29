@@ -1,5 +1,5 @@
 - name: print debug playbook
-  host: all
+  hosts: all
   tasks:
     - name: print debug task
       ansible.buitin.debug:
