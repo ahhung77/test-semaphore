@@ -1,0 +1,6 @@
+- name: print debug playbook
+  host: all
+  tasks:
+    - name: print debug task
+      ansible.buitin.debug:
+        msg: Hello world
