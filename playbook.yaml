@@ -3,7 +3,7 @@
   tasks:
     - name: run command
       ansible.builtin.raw: ls -lrt
-        register: out_put
+        register: output
     - name: print debug task
       ansible.builtin.debug:
-        msg: "Hello world {{ out_put }}"
+        msg: "Hello world {{ output }}"
