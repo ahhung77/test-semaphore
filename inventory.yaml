@@ -3,5 +3,5 @@ all:
     localhost:
       ansible_connection: local
     lehung:
-      ansible_address: 192.168.56.100
+      ansible_host: 192.168.56.100
       ansible_user: lehung
