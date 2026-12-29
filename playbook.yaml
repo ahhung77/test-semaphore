@@ -6,4 +6,4 @@
       register: output
     - name: print debug task
       ansible.builtin.debug:
-        msg: "Hello world {{ output }}"
+        msg: "Hello world {{ output.stdout }}"
