@@ -2,5 +2,5 @@
   hosts: all
   tasks:
     - name: print debug task
-      ansible.buitin.debug:
+      ansible.builtin.debug:
         msg: Hello world
