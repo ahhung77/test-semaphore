@@ -1,9 +1,15 @@
 - name: print debug playbook
   hosts: all
   tasks:
+    - name: run hostname
+      ansible.builtin.raw: hostnamne
+      register: output_hostname
     - name: run command
       ansible.builtin.raw: ls -lrt
       register: output
-    - name: print debug task
+    - name: print debug task hostname
+      ansible.builtin.debug:
+        msg: "Hello world {{ output_hostname.stdout }}"
+    - name: print debug task 
       ansible.builtin.debug:
         msg: "Hello world {{ output.stdout }}"
