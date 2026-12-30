@@ -2,7 +2,7 @@
   hosts: all
   tasks:
     - name: run hostname
-      ansible.builtin.raw: hostnamne
+      ansible.builtin.raw: hostname
       register: output_hostname
     - name: run command
       ansible.builtin.raw: ls -lrt
